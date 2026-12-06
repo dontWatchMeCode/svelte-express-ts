@@ -12,7 +12,7 @@ npm install
 npm run watch
 ```
 
-`npm run watch` compiles the server with `tsc`, restarts it with nodemon, and rebuilds the frontend with Vite. For production, run `npm run build` and then `npm start`. The build and watch commands require `.env`.
+`npm run watch` restarts Express when the server code changes and runs the frontend at <http://localhost:5173>. To build `dist/vite` and serve it from Express, run `npm run build` and then `npm start`.
 
 ## Docker
 
