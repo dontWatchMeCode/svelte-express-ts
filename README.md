@@ -24,3 +24,7 @@ docker compose up --build
 ```
 
 The image includes `.env` from build time, so use a demo file without secrets. Compose also reads `.env` at startup and publishes `127.0.0.1:${PORT}`.
+
+## License
+
+Public domain under the [Unlicense](LICENSE).

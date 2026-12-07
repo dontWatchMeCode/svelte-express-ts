@@ -17,7 +17,7 @@
   },
   "keywords": [],
   "author": "OnlyPain-ctrl",
-  "license": "ISC",
+  "license": "Unlicense",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.0.1",
